@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SwiftScan PDF",
+  "description": "A professional mobile-first PDF scanner with image enhancement and AI-powered document naming.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
